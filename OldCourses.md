@@ -32,7 +32,7 @@ Links to pages with information about each course will be added to the list belo
 + [MAT241 - Modern Statistics with Software](StatsWithR.md) (alternative webpage for [hybrid version](StatsWithR_Hybrid.md))
 + MAT275 - Calculus II
 + [MAT299 - Introduction to Proof and Problem Solving](ProofsCourse.md)
-+ [MAT300 - Statistics II: Regression Analysis](RegressionCourse.md)
++ [MAT300 - Statistics II: Regression Analysis](RegressionCourse_Balanced.md) ([older version with more Machine Learning focus](RegressionCourse.md))
 + MAT310 - Number Theory
 + [MAT350 - Applied Linear Algebra](LinearAlgebra.md)
 + [MAT370 - Numerical Analysis](NumericalAnalysis.md)
