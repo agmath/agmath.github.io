@@ -41,8 +41,8 @@ Below is a tentative timeline for our course. It includes preparatory work that 
 | 12 |  | [Interpretations of Models and Predictions](https://agmath.github.io/RegressionCourse/Updated/12d_InterpretingCoefficientsAndPredictions.html) | Homework 4 |
 | 13 |  | Exam I |  |
 | 14 |  | Project Preview <br/> [Residual Analyses](https://agmath.github.io/RegressionCourse/Updated/14d_ResidualAnalyses.html) | Homework 5 |
-| 15 |  | Categorical Predictors (Coming Soon) | Competition 5 |
-| 16 |  | Interpretations of Models with Categorical Predictors (Coming Soon) |  |
+| 15 |  | [Categorical Predictors](https://agmath.github.io/RegressionCourse/Updated/15d_UsingCategoricalPredictors.html)  | Competition 5 |
+| 16 |  | [Interpretations of Models with Categorical Predictors](https://agmath.github.io/RegressionCourse/Updated/16d_InterpretingCategoricalPredictors.html) |  |
 | 17 |  | Machine Learning and Missing Data (Coming Soon) |  |
 | 18 |  | Higher-Order Terms: Curvi-Linear Regression (Coming Soon) |  |
 | 19 |  | Interpretations of Models with Curvi-Linear Terms (Coming Soon) |  |
