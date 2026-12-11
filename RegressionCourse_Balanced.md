@@ -44,7 +44,7 @@ Below is a tentative timeline for our course. It includes preparatory work that 
 | 15 |  | [Categorical Predictors](https://agmath.github.io/RegressionCourse/Updated/15d_UsingCategoricalPredictors.html)  | Competition 5 |
 | 16 |  | [Interpretations of Models with Categorical Predictors](https://agmath.github.io/RegressionCourse/Updated/16d_InterpretingCategoricalPredictors.html) |  |
 | 17 |  | [Machine Learning and Missing Data](https://agmath.github.io/RegressionCourse/Updated/17d_MissingData.html) |  |
-| 18 |  | Higher-Order Terms: Curvi-Linear Regression (Coming Soon) |  |
+| 18 |  | [Higher-Order Terms: Curvi-Linear Regression](https://agmath.github.io/RegressionCourse/Updated/18d_CurviLinearRegression.html) |  |
 | 19 |  | Interpretations of Models with Curvi-Linear Terms (Coming Soon) |  |
 | 20 |  | Higher-Order Terms: Interactions (Coming Soon) |  |  |
 | 21 |  | Interpretations of Models with Interactions |  |
