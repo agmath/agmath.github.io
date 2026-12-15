@@ -46,7 +46,7 @@ Below is a tentative timeline for our course. It includes preparatory work that 
 | 17 |  | [Machine Learning and Missing Data](https://agmath.github.io/RegressionCourse/Updated/17d_MissingData.html) |  |
 | 18 |  | [Higher-Order Terms: Curvi-Linear Regression](https://agmath.github.io/RegressionCourse/Updated/18d_CurviLinearRegression.html) |  |
 | 19 |  | [Interpretations of Models with Curvi-Linear Terms](https://agmath.github.io/RegressionCourse/Updated/19d_InterpretingCurvature.html) |  |
-| 20 |  | Higher-Order Terms: Interactions (Coming Soon) |  |  |
+| 20 |  | Higher-Order Terms: Interactions (Coming Soon) |  |
 | 21 |  | Interpretations of Models with Interactions |  |
 | 22 |  | Exam II |  |
 | 23 |  | Brief Project Check-Ins <br/> Bias/Variance Trade-Off and Model Performance Concerns (Coming Soon) |  |
