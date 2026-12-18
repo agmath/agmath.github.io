@@ -49,8 +49,8 @@ Below is a tentative timeline for our course. It includes preparatory work that 
 | 20 |  | [Higher-Order Terms: Interactions](https://agmath.github.io/RegressionCourse/Updated/20d_InteractionsInModels.html) |  |
 | 21 |  | [Interpretations of Models with Interactions](https://agmath.github.io/RegressionCourse/Updated/21d_InterpretingInteractions.html) |  |
 | 22 |  | Exam II |  |
-| 23 |  | Brief Project Check-Ins <br/> Bias/Variance Trade-Off and Model Performance Concerns (Coming Soon) |  |
-| 24 |  | Performance Concerns Continued: Different Test, Different Expectations <br/> Cross-Validation and Unbiased Performance Estimates (Coming Soon) |  |
+| 23 |  | Brief Project Check-Ins <br/> [Bias/Variance Trade-Off and Model Performance Concerns](https://agmath.github.io/RegressionCourse/Updated/23d_BiasVarianceTradeoff.html) |  |
+| 24 |  | Cross-Validation and Unbiased Performance Estimates (Coming Soon) |  |
 | 25+ |  | Individual Meetings, Projects, and Optional Final Exams |  |
 
 <br/>
