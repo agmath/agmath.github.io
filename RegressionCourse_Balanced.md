@@ -41,13 +41,13 @@ Below is a tentative timeline for our course. It includes preparatory work that 
 | 12 |  | [Interpretations of Models and Predictions](https://agmath.github.io/RegressionCourse/Updated/12d_InterpretingCoefficientsAndPredictions.html) | Homework 4 |
 | 13 |  | Exam I |  |
 | 14 |  | Project Preview <br/> [Residual Analyses](https://agmath.github.io/RegressionCourse/Updated/14d_ResidualAnalyses.html) | Homework 5 |
-| 15 |  | [Categorical Predictors](https://agmath.github.io/RegressionCourse/Updated/15d_UsingCategoricalPredictors.html)  | Competition 5 |
-| 16 |  | [Interpretations of Models with Categorical Predictors](https://agmath.github.io/RegressionCourse/Updated/16d_InterpretingCategoricalPredictors.html) |  |
+| 15 |  | [Categorical Predictors](https://agmath.github.io/RegressionCourse/Updated/15d_UsingCategoricalPredictors.html)  |  |
+| 16 |  | [Interpretations of Models with Categorical Predictors](https://agmath.github.io/RegressionCourse/Updated/16d_InterpretingCategoricalPredictors.html) | [Competition 5](https://agmath.github.io/RegressionCourse/CA5_CategoricalPredictors_SubmitPredictions.html) |
 | 17 |  | [Machine Learning and Missing Data](https://agmath.github.io/RegressionCourse/Updated/17d_MissingData.html) |  |
 | 18 |  | [Higher-Order Terms: Curvi-Linear Regression](https://agmath.github.io/RegressionCourse/Updated/18d_CurviLinearRegression.html) |  |
 | 19 |  | [Interpretations of Models with Curvi-Linear Terms](https://agmath.github.io/RegressionCourse/Updated/19d_InterpretingCurvature.html) |  |
 | 20 |  | [Higher-Order Terms: Interactions](https://agmath.github.io/RegressionCourse/Updated/20d_InteractionsInModels.html) |  |
-| 21 |  | [Interpretations of Models with Interactions](https://agmath.github.io/RegressionCourse/Updated/21d_InterpretingInteractions.html) |  |
+| 21 |  | [Interpretations of Models with Interactions](https://agmath.github.io/RegressionCourse/Updated/21d_InterpretingInteractions.html) | [Competition 6](https://agmath.github.io/RegressionCourse/CA6_HigherOrderTerms_SubmitPredictions.html) |
 | 22 |  | Exam II |  |
 | 23 |  | Brief Project Check-Ins <br/> [Bias/Variance Trade-Off and Model Performance Concerns](https://agmath.github.io/RegressionCourse/Updated/23d_BiasVarianceTradeoff.html) |  |
 | 24 |  | [Cross-Validation and Unbiased Performance Estimates](https://agmath.github.io/RegressionCourse/Updated/24d_CrossValidation.html) |  |
