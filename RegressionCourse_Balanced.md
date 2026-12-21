@@ -50,7 +50,7 @@ Below is a tentative timeline for our course. It includes preparatory work that 
 | 21 |  | [Interpretations of Models with Interactions](https://agmath.github.io/RegressionCourse/Updated/21d_InterpretingInteractions.html) |  |
 | 22 |  | Exam II |  |
 | 23 |  | Brief Project Check-Ins <br/> [Bias/Variance Trade-Off and Model Performance Concerns](https://agmath.github.io/RegressionCourse/Updated/23d_BiasVarianceTradeoff.html) |  |
-| 24 |  | Cross-Validation and Unbiased Performance Estimates (Coming Soon) |  |
+| 24 |  | [Cross-Validation and Unbiased Performance Estimates](https://agmath.github.io/RegressionCourse/Updated/24d_CrossValidation.html) |  |
 | 25+ |  | Individual Meetings, Projects, and Optional Final Exams |  |
 
 <br/>
