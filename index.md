@@ -41,10 +41,11 @@ All the materials you find on this site are free to use; I hope you find them us
 (**Page Quick-Links:** [Current Courses](#currently-teaching), [Previous Courses](OldCourses.md), [Undergraduate Research](#research-with-undergraduates), [DS/ML](#data-science-and-machine-learning), [Miscellaneous](#other-initiatives)), 
   
 
-### Teaching (Fall 2026)
+### Teaching (Spring 2027)
 
-+ [MAT142 - PreCalculus with Limits](Precalculus.md)
++ [MAT240 - PreCalculus with Limits](StatsWithExcel_OI.md)
 + [MAT241 - Modern Statistics with Software](StatsWithR.md)
++ [MAT300 - Regression Analysis](RegressionCourse_Balanced.md)
 
 ### Course Information from Previous Semesters
 
