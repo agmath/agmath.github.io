@@ -43,7 +43,7 @@ Below is a tentative timeline for our course. It includes preparatory work that 
 | 14 |  | Project Preview <br/> [Residual Analyses](https://agmath.github.io/RegressionCourse/Updated/14d_ResidualAnalyses.html) | [Homework 4](https://agmath.github.io/RegressionCourse/Updated/HW4_ResidualPlots.html) |
 | 15 |  | [Categorical Predictors](https://agmath.github.io/RegressionCourse/Updated/15d_UsingCategoricalPredictors.html)  |  |
 | 16 |  | [Interpretations of Models with Categorical Predictors](https://agmath.github.io/RegressionCourse/Updated/16d_InterpretingCategoricalPredictors.html) | [Competition 5](https://agmath.github.io/RegressionCourse/CA5_CategoricalPredictors_SubmitPredictions.html) |
-| 17 |  | [Machine Learning and Missing Data](https://agmath.github.io/RegressionCourse/Updated/17d_MissingData.html) | [Homework 5](https://agmath.github.io/RegressionCourse/Updated/HW5_MissingsessAndImputation.html) |
+| 17 |  | [Machine Learning and Missing Data](https://agmath.github.io/RegressionCourse/Updated/17d_MissingData.html) | [Homework 5](https://agmath.github.io/RegressionCourse/Updated/HW5_MissingnessAndImputation.html) |
 | 18 |  | [Higher-Order Terms: Curvi-Linear Regression](https://agmath.github.io/RegressionCourse/Updated/18d_CurviLinearRegression.html) |  |
 | 19 |  | [Interpretations of Models with Curvi-Linear Terms](https://agmath.github.io/RegressionCourse/Updated/19d_InterpretingCurvature.html) | [Homework 6](https://agmath.github.io/RegressionCourse/Updated/HW6_InterpretationsII.html) |
 | 20 |  | [Higher-Order Terms: Interactions](https://agmath.github.io/RegressionCourse/Updated/20d_InteractionsInModels.html) |  |
