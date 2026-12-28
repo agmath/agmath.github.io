@@ -43,7 +43,7 @@ All the materials you find on this site are free to use; I hope you find them us
 
 ### Teaching (Spring 2027)
 
-+ [MAT240 - PreCalculus with Limits](StatsWithExcel_OI.md)
++ [MAT240 - Applied Statistics](StatsWithExcel_OI.md)
 + [MAT241 - Modern Statistics with Software](StatsWithR.md)
 + [MAT300 - Regression Analysis](RegressionCourse_Balanced.md)
 
