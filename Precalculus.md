@@ -49,8 +49,9 @@ Below is a tentative timeline for our course. It includes a detailed set of disc
 | 24 | [Trigonometric Functions, Inverses, and Trigonometric Equations](https://colab.research.google.com/drive/1ZSj7L6AN1qYEg9I7hW7NQP68MOycDup_?usp=sharing) | [Class Slides](https://agmath.github.io/PreCalcWithLimits/Slide_Notes/D24_GraphsEquationsAndInverseTrig.html) <br/> [PDF Slides](https://agmath.github.io/PreCalcWithLimits/PDF_Notes/D24_Precalc.pdf) | HW 13 |
 | 25 | [Right Triangle Trigonometry](https://colab.research.google.com/drive/1FMxt5kqckgGd-otYuXKtqEt3AGNBfYcB?usp=sharing) | [Class Slides](https://agmath.github.io/PreCalcWithLimits/Slide_Notes/D25_RightTriangleTrigonometry.html) <br/> [PDF Slides](https://agmath.github.io/PreCalcWithLimits/PDF_Notes/D25_Precalc.pdf) |  |
 | 26 | Exam IV |  |  |
-| 27 | Final Exams (Optional) |  |  |
+| 27 | Review | [Exam-Prep Escape Rooms](https://agmath.github.io/EscapeRooms/docs/PreCalcRooms/PreCalcIndex.html) |  |
 | 28 | Final Exams (Optional) |  |  |
+| 29 | Final Exams (Optional) |  |  |
 
 <br/>
 <br/>
